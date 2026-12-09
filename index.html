@@ -16,20 +16,24 @@ button{font:inherit;cursor:pointer;border:0}
 .top{display:flex;justify-content:space-between;align-items:center;gap:16px}
 .logo{font-weight:900;letter-spacing:.5px}.logo small{display:block;color:#d9c69f;font-size:11px;font-weight:600}
 .pill{border:1px solid #c7a66a88;border-radius:30px;padding:8px 15px;color:#e8d8b7;font-size:12px}
-.hero-content{max-width:750px;margin:75px auto 0;text-align:center;position:relative;z-index:1}
+.hero-content{max-width:750px;margin:70px auto 0;text-align:center;position:relative;z-index:1}
 .eyebrow{color:#d4b779;letter-spacing:2px;font-size:13px}
 .hero h1{font:700 clamp(44px,8vw,82px)/1.2 'Amiri';margin:12px 0}
-.hero p{color:#e6dccc;font-size:16px;line-height:2;max-width:580px;margin:0 auto 25px}
-.primary{background:var(--gold);color:#2c1a1e;padding:14px 30px;border-radius:8px;font-weight:900;box-shadow:0 8px 25px #0003}
-.secondary{background:transparent;color:var(--cream);border:1px solid #c7a66a88;padding:13px 24px;border-radius:8px;margin-right:8px}
-.student-card{display:inline-flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;margin:8px auto 24px;padding:12px 20px;border:1px solid #c7a66a88;border-radius:14px;background:#ffffff0b;color:#f4eedf;font-size:14px}
-.student-card strong{color:#e5c98d}
+.hero p{color:#e6dccc;font-size:16px;line-height:2;max-width:580px;margin:0 auto 22px}
+.student-card{display:inline-flex;flex-wrap:wrap;justify-content:center;gap:10px 22px;margin:6px auto 26px;padding:13px 22px;border:1px solid #c7a66a99;border-radius:14px;background:linear-gradient(180deg,#ffffff14,#ffffff06);color:#f4eedf;font-size:14px;box-shadow:0 8px 20px #00000024}
+.student-card span{display:inline-flex;align-items:center;gap:6px}
+.student-card strong{color:#ebd096;font-weight:800}
+.hero-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:10px}
+.primary{background:var(--gold);color:#2c1a1e;padding:14px 30px;border-radius:8px;font-weight:900;box-shadow:0 8px 25px #0003;transition:transform .15s,background .15s}
+.primary:hover{background:#d4b57b;transform:translateY(-1px)}
+.secondary{background:transparent;color:var(--cream);border:1px solid #c7a66a88;padding:13px 24px;border-radius:8px;transition:background .15s}
+.secondary:hover{background:#ffffff12}
 .ornament{margin:35px auto 0;color:#c7a66a;font:30px 'Amiri'}
 .app{display:none;max-width:1100px;margin:auto;padding:26px 18px 60px}
 .nav{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:22px}
-.nav strong{color:var(--wine);font-size:20px}.nav button{background:#e7dcc7;color:var(--wine);padding:9px 14px;border-radius:7px}
+.nav strong{color:var(--wine);font-size:20px}.nav button{background:#e7dcc7;color:var(--wine);padding:9px 14px;border-radius:7px;font-weight:700}
 .tabs{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}
-.tab{padding:10px 16px;background:#e7dcc7;color:var(--wine);border-radius:7px;font-weight:700}
+.tab{padding:10px 16px;background:#e7dcc7;color:var(--wine);border-radius:7px;font-weight:700;transition:.15s}
 .tab.active{background:var(--wine);color:var(--cream)}
 .panel{background:var(--paper);border:1px solid #e3d6bf;border-radius:16px;padding:25px;box-shadow:0 10px 30px #3a20200b}
 .panel h2{font:700 32px 'Amiri';color:var(--wine);margin:0 0 8px}
@@ -40,52 +44,98 @@ button{font:inherit;cursor:pointer;border:0}
 .example{font:700 24px 'Amiri';color:var(--green);margin-top:8px}
 .gamehead{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center}
 .score{background:#f0e5d0;color:var(--wine);padding:8px 14px;border-radius:20px;font-weight:800}
-.question{font:700 30px 'Amiri';text-align:center;margin:26px 0 8px}
+.question{font:700 30px 'Amiri';text-align:center;margin:24px 0 8px}
 .hint{text-align:center;color:var(--muted)}
-.answers{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin:24px 0}
-.answer{background:#f1e8d8;border:1px solid #e0d1b5;padding:16px;border-radius:10px;font:700 25px 'Amiri';color:var(--wine)}
-.answer:hover{background:#e9d8b9}.answer:disabled{cursor:default;opacity:.8}
+.answers{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px;margin:22px 0}
+.answer{background:#f1e8d8;border:2px solid #e0d1b5;padding:16px;border-radius:10px;font:700 25px 'Amiri';color:var(--wine);transition:.15s}
+.answer:hover:not(:disabled){background:#e9d8b9;transform:translateY(-1px)}
+.answer:disabled{cursor:default;opacity:.88}
 .feedback{text-align:center;min-height:35px;font-weight:800;line-height:1.8}
-.next{display:block;margin:15px auto 0;background:var(--wine);color:white;padding:12px 25px;border-radius:8px}
+.next{display:block;margin:15px auto 0;background:var(--wine);color:white;padding:12px 26px;border-radius:8px;font-weight:700}
+.next:hover{background:var(--wine2)}
 .hidden{display:none!important}
 .progress{height:7px;background:#e7dcc7;border-radius:20px;overflow:hidden;margin:12px 0}
 .progress span{display:block;height:100%;background:var(--gold);width:0;transition:.3s}
-.runner{height:285px;border-radius:14px;background:linear-gradient(#e9dfd0 0%,#eadfc9 70%,#d8c4a1 70%,#c7ad82 100%);position:relative;overflow:hidden;margin:18px 0;border:1px solid #d1bd98}
-.runner:before{content:'☁';position:absolute;top:16px;right:14%;font-size:35px;color:#fff9}
-.runner:after{content:'☁';position:absolute;top:45px;left:12%;font-size:27px;color:#fff8}
-.track{position:absolute;bottom:36px;left:0;right:0;height:5px;background:#9b835e}
-.track:after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 30px,#fff8 30px 52px);animation:roadMove .5s linear infinite}
-@keyframes roadMove{to{background-position:52px 0}}
-.runnerchar{position:absolute;z-index:2;bottom:39px;left:12%;font-size:58px;filter:drop-shadow(0 4px 2px #513b2a33);transform-origin:center bottom}
-.runnerchar.running{animation:runBob .22s infinite alternate}
-.runnerchar.jump{animation:jump .75s ease-in-out}
-@keyframes runBob{from{transform:translateY(0) rotate(-5deg)}to{transform:translateY(-7px) rotate(5deg)}}
-@keyframes jump{0%{transform:translateY(0) rotate(0)}35%{transform:translateY(-105px) rotate(-12deg)}70%{transform:translateY(-95px) rotate(8deg)}100%{transform:translateY(0) rotate(0)}}
-.obstacle{position:absolute;z-index:1;bottom:40px;right:13%;font-size:50px;transition:right .85s ease}
-.obstacle.passed{right:-18%}
-.runner-label{position:absolute;top:12px;right:14px;background:#fff9;border-radius:20px;padding:5px 12px;color:var(--wine);font-size:12px;font-weight:800}
-.maze-wrap{background:#f5efdf;border:1px solid #e3d6bf;border-radius:14px;padding:16px;margin:18px auto;max-width:570px}
-.maze-top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:var(--wine);font-weight:800;margin-bottom:12px}
+
+/* Running Mini-Game */
+.runner{height:285px;border-radius:14px;background:linear-gradient(#e9dfd0 0%,#eadfc9 72%,#d8c4a1 72%,#c7ad82 100%);position:relative;overflow:hidden;margin:18px 0;border:1px solid #d1bd98;direction:ltr}
+.runner:before{content:'☁';position:absolute;top:16px;right:14%;font-size:35px;color:#fff9;animation:cloudDrift 14s linear infinite}
+.runner:after{content:'☁';position:absolute;top:45px;left:18%;font-size:27px;color:#fff8;animation:cloudDrift 19s linear infinite reverse}
+@keyframes cloudDrift{0%{transform:translateX(0)}50%{transform:translateX(-28px)}100%{transform:translateX(0)}}
+.track{position:absolute;bottom:38px;left:0;right:0;height:6px;background:#9b835e;overflow:hidden}
+.track:after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 28px,#fff8 28px 50px)}
+.track.moving:after{animation:roadMove .45s linear infinite}
+@keyframes roadMove{from{background-position:0 0}to{background-position:-50px 0}}
+.runnerchar{position:absolute;z-index:3;bottom:42px;left:14%;font-size:56px;line-height:1;filter:drop-shadow(0 5px 3px #513b2a33);transform-origin:center bottom;transform:scaleX(-1);user-select:none}
+.runnerchar.running{animation:runBob .26s ease-in-out infinite alternate}
+.runnerchar.jump{animation:jumpArc 1.05s cubic-bezier(.25,.65,.35,1) forwards}
+.runnerchar.stumble{animation:stumbleHit .55s ease-in-out}
+@keyframes runBob{from{transform:scaleX(-1) translateY(0) rotate(-4deg)}to{transform:scaleX(-1) translateY(-8px) rotate(4deg)}}
+@keyframes jumpArc{
+ 0%{transform:scaleX(-1) translateY(0) rotate(0deg)}
+ 28%{transform:scaleX(-1) translateY(-118px) rotate(-10deg)}
+ 55%{transform:scaleX(-1) translateY(-126px) rotate(0deg)}
+ 80%{transform:scaleX(-1) translateY(-42px) rotate(8deg)}
+ 100%{transform:scaleX(-1) translateY(0) rotate(0deg)}
+}
+@keyframes stumbleHit{
+ 0%{transform:scaleX(-1) translateX(0) rotate(0deg)}
+ 30%{transform:scaleX(-1) translateX(-14px) rotate(18deg)}
+ 65%{transform:scaleX(-1) translateX(6px) rotate(-8deg)}
+ 100%{transform:scaleX(-1) translateX(0) rotate(0deg)}
+}
+.obstacle{position:absolute;z-index:2;bottom:42px;left:82%;font-size:48px;line-height:1;user-select:none;will-change:left}
+.obstacle.approaching{animation:obstacleWait 1.8s ease-in-out infinite alternate}
+@keyframes obstacleWait{from{left:82%}to{left:74%}}
+.obstacle.cross-success{animation:obstacleCross 1.15s linear forwards}
+@keyframes obstacleCross{
+ 0%{left:78%;opacity:1}
+ 45%{left:14%;opacity:1}
+ 85%{left:-10%;opacity:1}
+ 100%{left:-18%;opacity:0}
+}
+.obstacle.cross-hit{animation:obstacleCrash .7s ease-out forwards}
+@keyframes obstacleCrash{
+ 0%{left:78%}
+ 65%{left:21%}
+ 82%{left:26%;transform:rotate(16deg)}
+ 100%{left:24%;transform:rotate(0deg)}
+}
+.runner-label{position:absolute;top:12px;right:14px;background:#fffc;border:1px solid #d8c4a1;border-radius:20px;padding:6px 14px;color:var(--wine);font-size:13px;font-weight:800;direction:rtl;z-index:4}
+.runner-dust{position:absolute;bottom:42px;left:13%;font-size:20px;opacity:0;pointer-events:none;z-index:1}
+.runner-dust.puff{animation:dustPuff .65s ease-out forwards}
+@keyframes dustPuff{0%{opacity:.9;transform:translate(0,0) scale(.7)}100%{opacity:0;transform:translate(-34px,-16px) scale(1.4)}}
+
+/* Letter Maze */
+.maze-wrap{background:#f5efdf;border:1px solid #e3d6bf;border-radius:14px;padding:16px;margin:18px auto;max-width:580px}
+.maze-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;color:var(--wine);font-weight:800;margin-bottom:12px}
+.maze-legend{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-bottom:10px}
 .maze{display:grid;grid-template-columns:repeat(9,1fr);gap:4px;max-width:440px;margin:auto;direction:ltr}
-.cell{aspect-ratio:1;border-radius:5px;background:#fffaf0;border:1px solid #e2d4ba;display:grid;place-items:center;font-size:clamp(15px,3vw,25px)}
-.cell.wall{background:#501b2a;border-color:#501b2a}
-.cell.start{background:#dce8dc;color:#31533e;font-size:12px;font-weight:900}
-.cell.finish{background:#e8d8b9;color:#501b2a;font-size:12px;font-weight:900}
-.cell.player{background:#c7a66a;color:#24151c;box-shadow:0 0 0 3px #c7a66a66}
-.maze-controls{display:grid;grid-template-columns:repeat(3,52px);gap:6px;justify-content:center;margin:16px auto 6px;direction:ltr}
-.maze-controls button{height:46px;border-radius:9px;background:var(--wine);color:white;font-size:20px}
-.maze-controls button:disabled{opacity:.35}
+.cell{aspect-ratio:1;border-radius:6px;background:#fffaf0;border:1px solid #e2d4ba;display:grid;place-items:center;font-size:clamp(14px,3vw,23px);font-weight:800;position:relative;transition:background .2s,transform .15s}
+.cell.wall{background:#501b2a;border-color:#3b121e;box-shadow:inset 0 2px 4px #0003}
+.cell.visited{background:#f2e7cf}
+.cell.start{background:#dce8dc;border-color:#9fc0a4;color:#31533e;font-size:11px;font-weight:900}
+.cell.finish{background:#e8d8b9;border-color:#c7a66a;color:#501b2a;font-size:18px}
+.cell.gate-closed{background:#f7e2c4;border:2px solid #c78b3a;color:#7a4310}
+.cell.gate-open{background:#e2efe4;border:1px dashed #6a9c78;color:#3b6b4a}
+.cell.player{background:#c7a66a;border-color:#8e6f35;color:#24151c;box-shadow:0 0 0 3px #c7a66a66;transform:scale(1.04);z-index:2}
+.maze-controls{display:grid;grid-template-columns:repeat(3,54px);gap:6px;justify-content:center;margin:16px auto 6px;direction:ltr}
+.maze-controls button{height:48px;border-radius:10px;background:var(--wine);color:white;font-size:20px;font-weight:800;box-shadow:0 3px 8px #501b2a2b}
+.maze-controls button:hover:not(:disabled){background:var(--wine2)}
+.maze-controls button:disabled{opacity:.35;cursor:not-allowed}
 .maze-note{text-align:center;color:var(--muted);font-size:13px;margin-top:8px}
-.maze-question{background:#fffaf0;border:1px solid #e3d6bf;border-radius:12px;padding:15px;margin-top:14px}
-.maze-question .answers{margin:12px 0 0}
+.maze-question{background:#fffaf0;border:2px solid #c7a66a;border-radius:12px;padding:16px;margin-top:14px;box-shadow:0 6px 18px #501b2a12}
+.maze-question .question{margin:6px 0 4px;font-size:26px}
+.maze-question .answers{margin:12px 0 4px}
 .footer{text-align:center;color:#8a7d70;font-size:12px;margin:30px 0}
 @media(max-width:700px){
- .hero-content{margin-top:55px}.hero{padding:22px 18px 42px;min-height:100svh}.top{align-items:flex-start}.logo{font-size:17px}.pill{font-size:10px;padding:7px 10px}
- .hero h1{font-size:clamp(48px,13vw,72px)}.hero p{font-size:14px}.primary,.secondary{width:100%;margin:6px 0;padding:14px 16px}
+ .hero-content{margin-top:46px}.hero{padding:22px 18px 42px;min-height:100svh}.top{align-items:flex-start}.logo{font-size:17px}.pill{font-size:10px;padding:7px 10px}
+ .hero h1{font-size:clamp(46px,13vw,70px)}.hero p{font-size:14px}.primary,.secondary{width:100%;margin:0;padding:14px 16px}
  .app{padding:16px 12px 40px}.panel{padding:16px}.nav{align-items:flex-start;flex-wrap:wrap}.nav strong{font-size:16px}
  .tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.tab{padding:11px 8px;font-size:13px}
  .answers{grid-template-columns:1fr 1fr}.answer{font-size:21px;padding:14px 8px}.question{font-size:25px}.runner{height:230px}
- .maze{gap:3px}.maze-wrap{padding:9px}
+ .runnerchar{font-size:48px}.obstacle{font-size:42px}
+ .maze{gap:3px}.maze-wrap{padding:10px}
 }
 </style>
 </head>
@@ -99,13 +149,14 @@ button{font:inherit;cursor:pointer;border:0}
   <div class="eyebrow">مغامرة في الكفاية الإملائية</div>
   <h1>فَاصِل<br>ونَواصِل</h1>
   <p>بين الفصل والوصل تبدأ الحكاية. تعلّم القواعد، اختبر دقّتك، واجمع النقاط في مغامرة تفاعلية باللغة العربية.</p>
-  <div class="student-card">
+  <div class="student-card" aria-label="بيانات الطالبة">
    <span>إعداد الطالبة: <strong>رزان العيتاني</strong></span>
-   <span>الصف: <strong>الثاني عشر</strong></span>
-   <span>الشعبة: <strong>ج</strong></span>
+   <span>الصف: <strong>الثاني عشر جيم</strong></span>
   </div>
-  <button class="primary" onclick="startApp()">ابدأ الرحلة ←</button>
-  <button class="secondary" onclick="startApp('learn')">تعرّف إلى القواعد</button>
+  <div class="hero-actions">
+   <button class="primary" onclick="startApp()">ابدأ الرحلة ←</button>
+   <button class="secondary" onclick="startApp('learn')">تعرّف إلى القواعد</button>
+  </div>
   <div class="ornament">✦　❖　✦</div>
  </div>
 </section>
@@ -144,11 +195,14 @@ button{font:inherit;cursor:pointer;border:0}
 
  <section id="runner" class="panel hidden">
   <h2>تحدّي الكلمات</h2>
-  <p class="muted">اختاري الكلمة المكتوبة كتابة صحيحة. عند الإجابة الصحيحة، شاهدي اللاعبة وهي تقفز فوق العقبة وتتقدم في السباق!</p>
+  <p class="muted">اختاري الكلمة المكتوبة كتابة صحيحة. عند الإجابة الصحيحة، تقترب العقبة وتقفز اللاعبة فوقها ببراعة لتواصل السباق!</p>
   <div class="gamehead"><span class="score">النقاط: <span id="rscore">٠</span></span><span class="score">الجولة: <span id="rround">١</span></span></div>
   <div class="runner" id="runnerScene">
-   <div class="runner-label" id="runnerLabel">استعدّي للانطلاق!</div>
-   <div class="track"></div><div class="runnerchar" id="runnerChar">🏃🏻‍♀️</div><div class="obstacle" id="robstacle">🪨</div>
+   <div class="runner-label" id="runnerLabel">اللاعبة تركض! اختاري الإجابة لتقفز</div>
+   <div class="track moving" id="runnerTrack"></div>
+   <div class="runner-dust" id="runnerDust">💨</div>
+   <div class="runnerchar running" id="runnerChar">🏃🏻‍♀️</div>
+   <div class="obstacle approaching" id="robstacle">🪨</div>
   </div>
   <div class="question" id="rquestion">أيّهما صحيح؟</div><div class="answers" id="ranswers"></div>
   <div class="feedback" id="rfeedback"></div>
@@ -157,27 +211,34 @@ button{font:inherit;cursor:pointer;border:0}
 
  <section id="maze" class="panel hidden">
   <h2>متاهة الحروف</h2>
-  <p class="muted">تحرّكي داخل المتاهة من نقطة البداية إلى المخرج. استخدمي الأسهم، وعند الوصول إلى البوابة أجيبي عن سؤال لغوي لفتح الطريق.</p>
+  <p class="muted">تحرّكي داخل المتاهة من نقطة البداية إلى المخرج. استخدمي الأسهم، وعند الوصول إلى البوابة أجيبي عن السؤال اللغوي لفتح الطريق.</p>
   <div class="maze-wrap">
    <div class="maze-top"><span>🟢 البداية</span><span id="mazeProgress">التقدّم: ٠٪</span><span>🏁 المخرج</span></div>
+   <div class="maze-legend">
+    <span>👩🏻‍🎓 اللاعبة</span>
+    <span>🔒 بوابة سؤال</span>
+    <span>🔓 بوابة مفتوحة</span>
+    <span>🏁 المخرج</span>
+   </div>
    <div class="maze" id="mazeGrid" aria-label="متاهة تفاعلية"></div>
    <div class="maze-controls">
-    <span></span><button onclick="moveMaze(0,-1)" aria-label="أعلى">↑</button><span></span>
-    <button onclick="moveMaze(-1,0)" aria-label="يسار">←</button>
-    <button onclick="moveMaze(0,1)" aria-label="أسفل">↓</button>
-    <button onclick="moveMaze(1,0)" aria-label="يمين">→</button>
+    <span></span><button id="btnUp" onclick="moveMaze(0,-1)" aria-label="أعلى">↑</button><span></span>
+    <button id="btnLeft" onclick="moveMaze(-1,0)" aria-label="يسار">←</button>
+    <button id="btnDown" onclick="moveMaze(0,1)" aria-label="أسفل">↓</button>
+    <button id="btnRight" onclick="moveMaze(1,0)" aria-label="يمين">→</button>
    </div>
    <div class="maze-note">يمكنك أيضاً استخدام أسهم لوحة المفاتيح. المربعات الداكنة جدران لا يمكن عبورها.</div>
   </div>
   <div class="maze-question hidden" id="mazeGate">
+   <div class="hint" id="mgateHint">بوابة مغلقة — أجيبي لفتح الممر</div>
    <div class="question" id="mquestion">بوابة السؤال</div>
    <div class="answers" id="mazeAnswers"></div>
    <div class="feedback" id="mfeedback"></div>
   </div>
   <div class="feedback" id="mazeStatus">ابدئي من المربع الأخضر، وابحثي عن الطريق إلى المخرج.</div>
-  <button class="next hidden" id="mazeRestart" onclick="resetMaze()">إعادة المتاهة</button>
+  <button class="next" id="mazeRestart" onclick="resetMaze()">إعادة المتاهة</button>
  </section>
- <div class="footer">إعداد الطالبة رزان العيتاني — الصف الثاني عشر، الشعبة ج<br>فَاصِل ونَواصِل — تعلّم، جرّب، واكتب بثقة ✦</div>
+ <div class="footer">إعداد الطالبة رزان العيتاني — الصف الثاني عشر جيم<br>فَاصِل ونَواصِل — تعلّم، جرّب، واكتب بثقة ✦</div>
 </main>
 
 <script>
@@ -191,151 +252,464 @@ const questions=[
  {q:'اختر الرسم الصحيح:',opts:['عجبت مما رأيت','عجبت ممّا رأيت'],a:1,why:'«ما» الموصولة تكتب متصلة بعد حرف الجر.'},
  {q:'أيّهما صحيح؟',opts:['لكيلا تتأخر','لكي لا تتأخر'],a:0,why:'تُوصل «كي» بـ«لا» في هذا الموضع.'}
 ];
-let qi=0,score=0,answered=false;
+let qi=0,score=0,answered=false,quizCompleted=false;
+
 function ar(n){return String(n).replace(/[0-9]/g,d=>'٠١٢٣٤٥٦٧٨٩'[d])}
-function startApp(tab='learn'){document.getElementById('home').style.display='none';document.getElementById('app').style.display='block';showTab(tab)}
-function goHome(){document.getElementById('home').style.display='block';document.getElementById('app').style.display='none'}
+
+function resetQuizState(){
+ qi=0;
+ score=0;
+ answered=false;
+ quizCompleted=false;
+ const nextBtn=document.getElementById('nextq');
+ nextBtn.textContent='السؤال التالي';
+ nextBtn.onclick=nextQuestion;
+ nextBtn.classList.add('hidden');
+}
+
+function startApp(tab='learn'){
+ document.getElementById('home').style.display='none';
+ document.getElementById('app').style.display='block';
+ showTab(tab);
+}
+
+function goHome(){
+ document.getElementById('home').style.display='block';
+ document.getElementById('app').style.display='none';
+ resetQuizState();
+}
+
 function showTab(id){
  document.querySelectorAll('.app>section').forEach(s=>s.classList.add('hidden'));
  document.getElementById(id).classList.remove('hidden');
  document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.tab===id));
- if(id==='challenge'&&!document.getElementById('qtext').textContent)renderQ();
- if(id==='runner'&&!runnerReady){runnerReady=true;renderRunner()}
- if(id==='maze'&&!mazeReady){mazeReady=true;drawMaze()}
+ if(id==='challenge'){
+  if(quizCompleted){resetQuizState();}
+  if(!document.getElementById('qtext').textContent||qi===0&&!answered){renderQ();}
+ }
+ if(id==='runner'){
+  if(!runnerReady){runnerReady=true;}
+  renderRunner();
+ }
+ if(id==='maze'){
+  if(!mazeReady){mazeReady=true;resetMaze();}
+  else{drawMaze();}
+ }
 }
+
 function renderQ(){
- const q=questions[qi];answered=false;document.getElementById('qtext').textContent=q.q;
+ const q=questions[qi];
+ answered=false;
+ document.getElementById('qtext').textContent=q.q;
  document.getElementById('qhint').textContent='السؤال '+ar(qi+1)+' من '+ar(questions.length);
- const box=document.getElementById('answers');box.innerHTML='';
- q.opts.forEach((o,i)=>{const b=document.createElement('button');b.className='answer';b.textContent=o;b.onclick=()=>answerQ(i);box.appendChild(b)});
- document.getElementById('feedback').textContent='';document.getElementById('nextq').classList.add('hidden');
- document.getElementById('progress').style.width=(qi/questions.length*100)+'%';document.getElementById('score').textContent=ar(score)
+ const box=document.getElementById('answers');
+ box.innerHTML='';
+ q.opts.forEach((o,i)=>{
+  const b=document.createElement('button');
+  b.className='answer';
+  b.textContent=o;
+  b.onclick=()=>answerQ(i);
+  box.appendChild(b);
+ });
+ document.getElementById('feedback').textContent='';
+ const n=document.getElementById('nextq');
+ n.classList.add('hidden');
+ n.textContent='السؤال التالي';
+ n.onclick=nextQuestion;
+ document.getElementById('progress').style.width=(qi/questions.length*100)+'%';
+ document.getElementById('score').textContent=ar(score);
 }
+
 function answerQ(i){
- if(answered)return;answered=true;const q=questions[qi],ok=i===q.a;if(ok)score++;
- const f=document.getElementById('feedback');f.textContent=(ok?'أحسنتِ! إجابة صحيحة. ':'ليست هذه الإجابة الصحيحة. ')+q.why;f.style.color=ok?'#476b59':'#9a3f43';
- document.querySelectorAll('#answers button').forEach((b,j)=>{b.disabled=true;if(j===q.a)b.style.border='2px solid #476b59'});
- document.getElementById('score').textContent=ar(score);const n=document.getElementById('nextq');n.classList.remove('hidden');n.textContent=qi===questions.length-1?'عرض النتيجة':'السؤال التالي'
+ if(answered)return;
+ answered=true;
+ const q=questions[qi],ok=i===q.a;
+ if(ok)score++;
+ const f=document.getElementById('feedback');
+ f.textContent=(ok?'أحسنتِ! إجابة صحيحة. ':'ليست هذه الإجابة الصحيحة. ')+q.why;
+ f.style.color=ok?'#476b59':'#9a3f43';
+ document.querySelectorAll('#answers button').forEach((b,j)=>{
+  b.disabled=true;
+  if(j===q.a){
+   b.style.border='2px solid #476b59';
+   b.style.background='#e1eee3';
+  }else if(j===i&&!ok){
+   b.style.border='2px solid #9a3f43';
+   b.style.background='#f5dede';
+  }
+ });
+ document.getElementById('score').textContent=ar(score);
+ const n=document.getElementById('nextq');
+ n.classList.remove('hidden');
+ n.textContent=qi===questions.length-1?'عرض النتيجة':'السؤال التالي';
 }
+
 function nextQuestion(){
- if(qi<questions.length-1){qi++;renderQ()}else{
- document.getElementById('qtext').textContent='أكملتِ التحدّي! نتيجتك: '+ar(score)+' من '+ar(questions.length);
- document.getElementById('answers').innerHTML='';document.getElementById('progress').style.width='100%';
- document.getElementById('feedback').textContent=score>=6?'ممتاز! أصبحتِ قريبة من لقب حارسة الكتابة.':'بداية جيدة! راجعي دليل القواعد وحاولي مجدداً.';
- const b=document.getElementById('nextq');b.textContent='إعادة التحدّي';b.onclick=()=>{qi=0;score=0;b.onclick=nextQuestion;renderQ()}
- }
-}
-
-/* سباق الركض: اللاعب والعقبة يتحركان فعلياً عند الإجابة الصحيحة */
-const runQs=[
- {q:'اختر الصحيح:',o:['أينما','أين ما'],a:0},
- {q:'اختر الصحيح:',o:['خمس مئة','خمسمئة'],a:0},
- {q:'اختر الصحيح:',o:['عمّن','عن من'],a:0},
- {q:'اختر الصحيح:',o:['لكيلا','لكي لا'],a:0},
- {q:'اختر الصحيح:',o:['فيمن','في من'],a:0}
-];
-let ri=0,rs=0,runnerReady=false,runnerLocked=false;
-function renderRunner(){
- runnerLocked=false;const q=runQs[ri%runQs.length];
- document.getElementById('rquestion').textContent=q.q;document.getElementById('rround').textContent=ar(ri+1);
- document.getElementById('rscore').textContent=ar(rs);document.getElementById('rfeedback').textContent='';
- document.getElementById('rnext').classList.add('hidden');document.getElementById('runnerLabel').textContent='اختاري الإجابة لتتحرك اللاعبة!';
- const ch=document.getElementById('runnerChar'),ob=document.getElementById('robstacle');
- ch.className='runnerchar';ob.className='obstacle';ob.textContent=['🪨','🪵','🌵','🧱','🪨'][ri%5];ob.style.right='13%';
- const box=document.getElementById('ranswers');box.innerHTML='';
- q.o.forEach((o,i)=>{const b=document.createElement('button');b.className='answer';b.textContent=o;b.onclick=()=>runnerAnswer(i);box.appendChild(b)})
-}
-function runnerAnswer(i){
- if(runnerLocked)return;runnerLocked=true;const q=runQs[ri%runQs.length],ok=i===q.a;
- document.querySelectorAll('#ranswers button').forEach((b,j)=>{b.disabled=true;if(j===q.a)b.style.border='2px solid #476b59'});
- const ch=document.getElementById('runnerChar'),ob=document.getElementById('robstacle'),f=document.getElementById('rfeedback');
- if(ok){
-  rs++;ch.classList.add('jump');ob.classList.add('passed');
-  document.getElementById('runnerLabel').textContent='قفزة رائعة!';
-  f.textContent='أحسنتِ! قفزت اللاعبة فوق العقبة وتقدّمت في السباق! +١ نقطة';f.style.color='#476b59';
+ if(qi<questions.length-1){
+  qi++;
+  renderQ();
  }else{
-  ch.classList.add('running');document.getElementById('runnerLabel').textContent='حاولي من جديد في الجولة القادمة';
-  f.textContent='لم تتجاوز اللاعبة العقبة هذه المرة. راجعي القاعدة وحاولي مجدداً.';f.style.color='#9a3f43';
+  quizCompleted=true;
+  document.getElementById('qtext').textContent='أحسنتِ! لقد أنهيتِ الاختبار بنتيجة '+ar(score)+' من '+ar(questions.length);
+  document.getElementById('qhint').textContent='اكتملت جميع أسئلة الكفاية الإملائية';
+  document.getElementById('answers').innerHTML='';
+  document.getElementById('progress').style.width='100%';
+  const f=document.getElementById('feedback');
+  f.style.color='#501b2a';
+  f.textContent=score>=6?'رائع! أظهرتِ إتقاناً مميزاً لقواعد الفصل والوصل.':'مجهود جميل! يمكنكِ العودة إلى القائمة الرئيسية أو مراجعة دليل القواعد في أي وقت.';
+  const b=document.getElementById('nextq');
+  b.classList.remove('hidden');
+  b.textContent='العودة إلى القائمة الرئيسية';
+  b.onclick=goHome;
  }
- document.getElementById('rscore').textContent=ar(rs);document.getElementById('rnext').classList.remove('hidden');
 }
-function runnerNext(){ri++;renderRunner()}
 
-/* متاهة مرسومة بممرات وجدران، مع تحريك اللاعب خطوة بخطوة */
+/* تحدّي الكلمات: لعبة جري وقفز متكاملة */
+const runQs=[
+ {q:'أيّهما صحيح؟',o:['أينما','أين ما'],a:0},
+ {q:'أيّهما صحيح؟',o:['خمس مئة','خمسمئة'],a:0},
+ {q:'أيّهما صحيح؟',o:['عمّن','عن من'],a:0},
+ {q:'أيّهما صحيح؟',o:['لكيلا','لكي لا'],a:0},
+ {q:'أيّهما صحيح؟',o:['فيمن','في من'],a:0},
+ {q:'أيّهما صحيح؟',o:['مِمّن','من من'],a:0},
+ {q:'أيّهما صحيح؟',o:['لئلا','لأن لا'],a:0}
+];
+let ri=0,rs=0,runnerReady=false,runnerLocked=false,runnerTimers=[];
+
+function clearRunnerTimers(){
+ runnerTimers.forEach(t=>clearTimeout(t));
+ runnerTimers=[];
+}
+
+function renderRunner(){
+ clearRunnerTimers();
+ runnerLocked=false;
+ const q=runQs[ri%runQs.length];
+ document.getElementById('rquestion').textContent=q.q;
+ document.getElementById('rround').textContent=ar(ri+1);
+ document.getElementById('rscore').textContent=ar(rs);
+ document.getElementById('rfeedback').textContent='';
+ document.getElementById('rnext').classList.add('hidden');
+ document.getElementById('runnerLabel').textContent='اللاعبة تركض! اختاري الإجابة لتقفز';
+
+ const ch=document.getElementById('runnerChar');
+ const ob=document.getElementById('robstacle');
+ const tr=document.getElementById('runnerTrack');
+ const dust=document.getElementById('runnerDust');
+
+ ch.className='runnerchar';
+ ob.className='obstacle';
+ dust.className='runner-dust';
+ tr.className='track moving';
+ ob.textContent=['🪨','🪵','🌵','🧱','🪨','🪵','🌵'][ri%7];
+
+ void ch.offsetWidth;
+ ch.classList.add('running');
+ ob.classList.add('approaching');
+
+ const box=document.getElementById('ranswers');
+ box.innerHTML='';
+ q.o.forEach((o,i)=>{
+  const b=document.createElement('button');
+  b.className='answer';
+  b.textContent=o;
+  b.onclick=()=>runnerAnswer(i);
+  box.appendChild(b);
+ });
+}
+
+function runnerAnswer(i){
+ if(runnerLocked)return;
+ runnerLocked=true;
+ clearRunnerTimers();
+ const q=runQs[ri%runQs.length],ok=i===q.a;
+ document.querySelectorAll('#ranswers button').forEach((b,j)=>{
+  b.disabled=true;
+  if(j===q.a){
+   b.style.border='2px solid #476b59';
+   b.style.background='#e1eee3';
+  }else if(j===i&&!ok){
+   b.style.border='2px solid #9a3f43';
+   b.style.background='#f5dede';
+  }
+ });
+
+ const ch=document.getElementById('runnerChar');
+ const ob=document.getElementById('robstacle');
+ const tr=document.getElementById('runnerTrack');
+ const dust=document.getElementById('runnerDust');
+ const f=document.getElementById('rfeedback');
+
+ if(ok){
+  rs++;
+  document.getElementById('rscore').textContent=ar(rs);
+  document.getElementById('runnerLabel').textContent='قفزة رائعة! تجاوزت العقبة';
+  ob.className='obstacle';
+  void ob.offsetWidth;
+  ob.classList.add('cross-success');
+
+  runnerTimers.push(setTimeout(()=>{
+   ch.className='runnerchar';
+   dust.className='runner-dust';
+   void ch.offsetWidth;
+   void dust.offsetWidth;
+   ch.classList.add('jump');
+   dust.classList.add('puff');
+  },160));
+
+  runnerTimers.push(setTimeout(()=>{
+   ch.className='runnerchar running';
+   f.textContent='أحسنتِ! قفزت اللاعبة فوق العقبة وتقدّمت في السباق! +١ نقطة';
+   f.style.color='#476b59';
+   document.getElementById('rnext').classList.remove('hidden');
+  },1220));
+ }else{
+  document.getElementById('runnerLabel').textContent='اصطدمت بالعقبة! حاولي مجدداً';
+  ob.className='obstacle';
+  void ob.offsetWidth;
+  ob.classList.add('cross-hit');
+
+  runnerTimers.push(setTimeout(()=>{
+   tr.classList.remove('moving');
+   ch.className='runnerchar stumble';
+  },430));
+
+  runnerTimers.push(setTimeout(()=>{
+   f.textContent='لم تتجاوز اللاعبة العقبة هذه المرة. راجعي القاعدة وحاولي في الجولة القادمة.';
+   f.style.color='#9a3f43';
+   document.getElementById('rnext').classList.remove('hidden');
+  },980));
+ }
+}
+
+function runnerNext(){
+ ri++;
+ renderRunner();
+}
+
+/* متاهة الحروف: مسار متكامل مع بوابات أسئلة تُفتح بالإجابة الصحيحة */
 const mazeMap=[
  '#########',
  '#S..#...#',
- '###.#.#.#',
+ '###.#G#.#',
  '#...#.#.#',
  '#.###.#.#',
- '#.....#.#',
+ '#..G..#.#',
  '#####.#.#',
- '#.......E',
+ '#.....GE#',
  '#########'
 ];
-let mazeReady=false,mx=1,my=1,mazeGateOpen=false,mazeWon=false,mazeGateCount=0;
+
 const gateQuestions=[
  {q:'كيف تُكتب «من + من»؟',o:['من من','ممن','منمَن'],a:1},
  {q:'كيف تُكتب «عن + من»؟',o:['عنمن','عمّن','عن من'],a:1},
- {q:'اختر الكتابة الصحيحة:',o:['ثلاثمئة','ثلاث مئة','ثلاث-مئة'],a:1},
- {q:'اختر الكتابة الصحيحة:',o:['إنما','إن ما','إن-ما'],a:0}
+ {q:'اختر الكتابة الصحيحة:',o:['ثلاثمئة','ثلاث مئة','ثلاث-مئة'],a:0},
+ {q:'اختر الكتابة الصحيحة:',o:['كي لا تتأخر','كيلا تتأخر','كي-لا'],a:1},
+ {q:'كيف تُكتب «في + من»؟',o:['في من','فيمن','فيمَن'],a:1}
 ];
-const gates=[{x:3,y:1},{x:3,y:3},{x:5,y:5},{x:5,y:7}];
-const pathCells=mazeMap.join('').split('').filter(c=>c!== '#').length;
+
+let mazeReady=false;
+let mx=1,my=1;
+let mazeWon=false;
+let activeGateKey=null;
+let openedGates=new Set();
+let visitedCells=new Set(['1,1']);
+let gateQuestionMap={};
+
+function initMazeData(){
+ mx=1;
+ my=1;
+ mazeWon=false;
+ activeGateKey=null;
+ openedGates=new Set();
+ visitedCells=new Set(['1,1']);
+ gateQuestionMap={};
+ let qIdx=0;
+ for(let y=0;y<mazeMap.length;y++){
+  for(let x=0;x<mazeMap[y].length;x++){
+   if(mazeMap[y][x]==='G'){
+    gateQuestionMap[x+','+y]=qIdx%gateQuestions.length;
+    qIdx++;
+   }
+  }
+ }
+}
+
+function setMazeControlsEnabled(enabled){
+ ['btnUp','btnDown','btnLeft','btnRight'].forEach(id=>{
+  const el=document.getElementById(id);
+  if(el)el.disabled=!enabled;
+ });
+}
+
+function updateMazeProgress(){
+ const totalWalkable=26;
+ const pct=mazeWon?100:Math.min(96,Math.round(((visitedCells.size-1)/totalWalkable)*100));
+ document.getElementById('mazeProgress').textContent='التقدّم: '+ar(pct)+'٪';
+}
+
 function drawMaze(){
- const grid=document.getElementById('mazeGrid');grid.innerHTML='';
- mazeMap.forEach((row,y)=>[...row].forEach((cell,x)=>{
-  const d=document.createElement('div');d.className='cell';
-  if(cell==='#')d.classList.add('wall');
-  if(cell==='S'){d.classList.add('start');d.textContent='بداية'}
-  if(cell==='E'){d.classList.add('finish');d.textContent='خروج'}
-  if(x===mx&&y===my){d.classList.add('player');d.textContent='🏃🏻‍♀️'}
-  grid.appendChild(d)
- }));
- const moved=mazeMap.slice(0,my).reduce((n,row)=>n+[...row].filter(c=>c!=='#').length,0)+mx;
- document.getElementById('mazeProgress').textContent='التقدّم: '+ar(Math.min(100,Math.round((moved/30)*100)))+'٪'
+ const grid=document.getElementById('mazeGrid');
+ grid.innerHTML='';
+ for(let y=0;y<mazeMap.length;y++){
+  for(let x=0;x<mazeMap[y].length;x++){
+   const ch=mazeMap[y][x];
+   const key=x+','+y;
+   const cell=document.createElement('div');
+   cell.className='cell';
+   if(ch==='#'){
+    cell.classList.add('wall');
+   }else{
+    if(visitedCells.has(key))cell.classList.add('visited');
+    if(ch==='S'){
+     cell.classList.add('start');
+     if(mx!==x||my!==y)cell.textContent='البداية';
+    }else if(ch==='E'){
+     cell.classList.add('finish');
+     if(mx!==x||my!==y)cell.textContent='🏁';
+    }else if(ch==='G'){
+     if(openedGates.has(key)){
+      cell.classList.add('gate-open');
+      if(mx!==x||my!==y)cell.textContent='🔓';
+     }else{
+      cell.classList.add('gate-closed');
+      cell.textContent='🔒';
+     }
+    }
+    if(mx===x&&my===y){
+     cell.classList.add('player');
+     cell.textContent='👩🏻‍🎓';
+    }
+   }
+   grid.appendChild(cell);
+  }
+ }
+ updateMazeProgress();
 }
-function isGate(x,y){return gates.some(g=>g.x===x&&g.y===y)}
+
+function openGatePrompt(key){
+ activeGateKey=key;
+ setMazeControlsEnabled(false);
+ const q=gateQuestions[gateQuestionMap[key]??0];
+ const gateBox=document.getElementById('mazeGate');
+ gateBox.classList.remove('hidden');
+ document.getElementById('mquestion').textContent=q.q;
+ document.getElementById('mfeedback').textContent='';
+ const status=document.getElementById('mazeStatus');
+ status.textContent='وصلتِ إلى بوابة مغلقة! أجيبي عن السؤال لفتح الطريق.';
+ status.style.color='#7a4310';
+
+ const box=document.getElementById('mazeAnswers');
+ box.innerHTML='';
+ q.o.forEach((opt,idx)=>{
+  const btn=document.createElement('button');
+  btn.className='answer';
+  btn.textContent=opt;
+  btn.onclick=()=>answerMazeGate(idx,q);
+  box.appendChild(btn);
+ });
+}
+
+function answerMazeGate(selectedIdx,q){
+ const fb=document.getElementById('mfeedback');
+ const status=document.getElementById('mazeStatus');
+ const [gx,gy]=activeGateKey.split(',').map(Number);
+
+ if(selectedIdx===q.a){
+  document.querySelectorAll('#mazeAnswers button').forEach((b,j)=>{
+   b.disabled=true;
+   if(j===q.a){
+    b.style.border='2px solid #476b59';
+    b.style.background='#e1eee3';
+   }
+  });
+  openedGates.add(activeGateKey);
+  mx=gx;
+  my=gy;
+  visitedCells.add(activeGateKey);
+  activeGateKey=null;
+  fb.textContent='إجابة صحيحة! فُتحت البوابة وتقدّمتِ في المتاهة.';
+  fb.style.color='#476b59';
+  status.textContent='تم فتح البوابة! تابعي السير نحو المخرج 🏁';
+  status.style.color='#476b59';
+  drawMaze();
+  setMazeControlsEnabled(true);
+  setTimeout(()=>{
+   if(!activeGateKey){
+    document.getElementById('mazeGate').classList.add('hidden');
+   }
+  },900);
+ }else{
+  fb.textContent='إجابة غير صحيحة، البوابة ما زالت مغلقة. جرّبي خياراً آخر!';
+  fb.style.color='#9a3f43';
+  const buttons=document.querySelectorAll('#mazeAnswers button');
+  if(buttons[selectedIdx]){
+   buttons[selectedIdx].disabled=true;
+   buttons[selectedIdx].style.border='2px solid #9a3f43';
+   buttons[selectedIdx].style.background='#f5dede';
+  }
+ }
+}
+
 function moveMaze(dx,dy){
- if(mazeWon||!document.getElementById('mazeGate').classList.contains('hidden'))return;
- const nx=mx+dx,ny=my+dy;if(ny<0||ny>=mazeMap.length||nx<0||nx>=mazeMap[0].length)return;
- if(mazeMap[ny][nx]==='#') {document.getElementById('mazeStatus').textContent='هذا جدار! جرّبي طريقاً آخر.';return}
- if(isGate(nx,ny)&&!mazeGateOpen){showMazeGate();return}
- mx=nx;my=ny;mazeGateOpen=false;drawMaze();
- if(mazeMap[my][mx]==='E'){mazeWon=true;document.getElementById('mazeStatus').textContent='وصلتِ إلى المخرج! أحسنتِ، أكملتِ المتاهة بنجاح! 🎉';document.getElementById('mazeRestart').classList.remove('hidden')}
- else document.getElementById('mazeStatus').textContent='ممتاز! تابعي البحث عن المخرج.'
+ if(mazeWon||activeGateKey)return;
+ const nx=mx+dx;
+ const ny=my+dy;
+ if(ny<0||ny>=mazeMap.length||nx<0||nx>=mazeMap[0].length)return;
+ const target=mazeMap[ny][nx];
+ const status=document.getElementById('mazeStatus');
+
+ if(target==='#'){
+  status.textContent='هذا جدار مغلق، اختاري اتجاهاً آخر في الممر.';
+  status.style.color='#9a3f43';
+  return;
+ }
+
+ const key=nx+','+ny;
+ if(target==='G'&&!openedGates.has(key)){
+  openGatePrompt(key);
+  return;
+ }
+
+ mx=nx;
+ my=ny;
+ visitedCells.add(key);
+
+ if(target==='E'){
+  mazeWon=true;
+  setMazeControlsEnabled(false);
+  drawMaze();
+  status.textContent='مبارك! وصلتِ إلى مخرج متاهة الحروف بنجاح 🎉';
+  status.style.color='#476b59';
+  return;
+ }
+
+ status.textContent='أحسنتِ! تابعي البحث عن الطريق إلى المخرج.';
+ status.style.color='#501b2a';
+ drawMaze();
 }
-function showMazeGate(){
- const q=gateQuestions[mazeGateCount%gateQuestions.length],gate=document.getElementById('mazeGate');
- gate.classList.remove('hidden');document.getElementById('mquestion').textContent='بوابة المتاهة: '+q.q;
- document.getElementById('mfeedback').textContent='أجيبي إجابة صحيحة لفتح هذا الممر.';
- const box=document.getElementById('mazeAnswers');box.innerHTML='';
- q.o.forEach((o,i)=>{const b=document.createElement('button');b.className='answer';b.textContent=o;b.onclick=()=>mazeGateAnswer(i);box.appendChild(b)})
-}
-function mazeGateAnswer(i){
- const q=gateQuestions[mazeGateCount%gateQuestions.length],f=document.getElementById('mfeedback');
- if(i===q.a){
-  f.textContent='صحيح! فُتحت البوابة. تحرّكي الآن إلى الأمام.';f.style.color='#476b59';
-  document.querySelectorAll('#mazeAnswers button').forEach(b=>b.disabled=true);
-  mazeGateCount++;mazeGateOpen=true;
-  const target=gates.find(g=>g.x===mx+1&&g.y===my)||gates.find(g=>g.x===mx-1&&g.y===my)||gates.find(g=>g.x===mx&&g.y===my+1)||gates.find(g=>g.x===mx&&g.y===my-1);
-  const go=document.createElement('button');go.className='next';go.textContent='افتحي الطريق وتابعي';go.onclick=()=>{
-   const options=[[1,0],[-1,0],[0,1],[0,-1]];let moved=false;
-   for(const [dx,dy] of options){if(isGate(mx+dx,my+dy)){mx+=dx;my+=dy;moved=true;break}}
-   if(moved){gate.classList.add('hidden');drawMaze();document.getElementById('mazeStatus').textContent='اجتزتِ البوابة! تابعي طريقك.'}
-  };
-  gate.appendChild(go);
- }else{f.textContent='ليست الإجابة الصحيحة. حاولي مرة أخرى لتفتحي البوابة.';f.style.color='#9a3f43'}
-}
+
 function resetMaze(){
- mx=1;my=1;mazeGateOpen=false;mazeWon=false;mazeGateCount=0;
- document.getElementById('mazeGate').classList.add('hidden');document.getElementById('mazeRestart').classList.add('hidden');
- document.getElementById('mazeStatus').textContent='ابدئي من المربع الأخضر، وابحثي عن الطريق إلى المخرج.';drawMaze()
+ initMazeData();
+ document.getElementById('mazeGate').classList.add('hidden');
+ document.getElementById('mfeedback').textContent='';
+ const status=document.getElementById('mazeStatus');
+ status.textContent='ابدئي من المربع الأخضر، وابحثي عن الطريق إلى المخرج.';
+ status.style.color='#501b2a';
+ setMazeControlsEnabled(true);
+ drawMaze();
 }
+
 document.addEventListener('keydown',e=>{
- if(document.getElementById('maze').classList.contains('hidden'))return;
- const map={ArrowUp:[0,-1],ArrowDown:[0,1],ArrowLeft:[-1,0],ArrowRight:[1,0]};
- if(map[e.key]){e.preventDefault();moveMaze(...map[e.key])}
+ const mazeSection=document.getElementById('maze');
+ if(mazeSection.classList.contains('hidden'))return;
+ if(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].includes(e.key)){
+  e.preventDefault();
+  if(e.key==='ArrowUp')moveMaze(0,-1);
+  if(e.key==='ArrowDown')moveMaze(0,1);
+  if(e.key==='ArrowLeft')moveMaze(-1,0);
+  if(e.key==='ArrowRight')moveMaze(1,0);
+ }
 });
 </script>
 </body>
