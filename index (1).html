@@ -1,40 +1,777 @@
+
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#501b2a">
 <title>فَاصِل ونَواصِل | منصّة اللغة العربية</title>
+
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700;800;900&display=swap');
-:root{--wine:#501b2a;--wine2:#702b3d;--gold:#c7a66a;--cream:#f4eedf;--paper:#fffaf0;--ink:#292326;--muted:#766b68;--green:#476b59;--red:#9a3f43}
-*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:'Cairo',sans-serif}button{font:inherit;cursor:pointer;border:0}.hero{min-height:100vh;background:radial-gradient(circle at 75% 20%,#7b3947 0,transparent 30%),linear-gradient(135deg,#24151c,#501b2a 65%,#2b171e);color:var(--cream);padding:26px 7vw 60px;position:relative;overflow:hidden}.hero:after{content:'وَ';position:absolute;left:4%;bottom:-140px;font:700 420px 'Amiri';color:#ffffff0b;pointer-events:none}.top{display:flex;justify-content:space-between;align-items:center;gap:16px}.logo{font-weight:900;letter-spacing:.5px}.logo small{display:block;color:#d9c69f;font-size:11px;font-weight:600}.pill{border:1px solid #c7a66a88;border-radius:30px;padding:8px 15px;color:#e8d8b7;font-size:12px}.hero-content{max-width:750px;margin:110px auto 0;text-align:center;position:relative;z-index:1}.eyebrow{color:#d4b779;letter-spacing:2px;font-size:13px}.hero h1{font:700 clamp(44px,8vw,82px)/1.2 'Amiri';margin:12px 0}.hero p{color:#e6dccc;font-size:16px;line-height:2;max-width:580px;margin:0 auto 30px}.primary{background:var(--gold);color:#2c1a1e;padding:14px 30px;border-radius:8px;font-weight:900;box-shadow:0 8px 25px #0003}.secondary{background:transparent;color:var(--cream);border:1px solid #c7a66a88;padding:13px 24px;border-radius:8px;margin-right:8px}.ornament{margin:35px auto 0;color:#c7a66a;font:30px 'Amiri'}.app{display:none;max-width:1100px;margin:auto;padding:26px 18px 60px}.nav{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:22px}.nav strong{color:var(--wine);font-size:20px}.nav button{background:#e7dcc7;color:var(--wine);padding:9px 14px;border-radius:7px}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}.tab{padding:10px 16px;background:#e7dcc7;color:var(--wine);border-radius:7px;font-weight:700}.tab.active{background:var(--wine);color:var(--cream)}.panel{background:var(--paper);border:1px solid #e3d6bf;border-radius:16px;padding:25px;box-shadow:0 10px 30px #3a20200b}.panel h2{font:700 32px 'Amiri';color:var(--wine);margin:0 0 8px}.muted{color:var(--muted);line-height:1.9}.rulegrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:13px;margin-top:18px}.rule{background:#f5efdf;border:1px solid #e7dac1;border-radius:12px;padding:16px}.rule h3{color:var(--wine);margin:0 0 8px}.example{font:700 24px 'Amiri';color:var(--green);margin-top:8px}.gamehead{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center}.score{background:#f0e5d0;color:var(--wine);padding:8px 14px;border-radius:20px;font-weight:800}.question{font:700 30px 'Amiri';text-align:center;margin:26px 0 8px}.hint{text-align:center;color:var(--muted)}.answers{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin:24px 0}.answer{background:#f1e8d8;border:1px solid #e0d1b5;padding:16px;border-radius:10px;font:700 25px 'Amiri';color:var(--wine)}.answer:hover{background:#e9d8b9}.feedback{text-align:center;min-height:35px;font-weight:800}.next{display:block;margin:15px auto 0;background:var(--wine);color:white;padding:12px 25px;border-radius:8px}.hidden{display:none!important}.runner{height:260px;border-radius:14px;background:linear-gradient(#eadfc9,#d8c4a1);position:relative;overflow:hidden;margin:18px 0;border:1px solid #d1bd98}.track{position:absolute;bottom:28px;left:0;right:0;height:4px;background:#9b835e}.runnerchar{position:absolute;bottom:35px;left:12%;font-size:45px;transition:.2s}.obstacle{position:absolute;bottom:35px;right:15%;font:700 32px 'Amiri';color:var(--wine);background:#fff8e9;padding:7px 15px;border-radius:9px}.mazegrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:430px;margin:20px auto}.mazegrid button{aspect-ratio:1;background:#eadfc9;border:1px solid #d4c19e;border-radius:9px;color:var(--wine);font-size:27px}.mazegrid button.opened{background:#dce8dc;color:var(--green)}.footer{text-align:center;color:#8a7d70;font-size:12px;margin:30px 0}.progress{height:7px;background:#e7dcc7;border-radius:20px;overflow:hidden;margin:12px 0}.progress span{display:block;height:100%;background:var(--gold);width:0;transition:.3s}@media(max-width:700px){.hero-content{margin-top:72px}.hero{padding:22px 18px 42px;min-height:100svh}.top{align-items:flex-start}.logo{font-size:17px}.pill{font-size:10px;padding:7px 10px}.hero h1{font-size:clamp(48px,13vw,72px)}.hero p{font-size:14px}.primary,.secondary{width:100%;margin:6px 0;padding:14px 16px}.app{padding:16px 12px 40px}.panel{padding:16px}.nav{align-items:flex-start;flex-wrap:wrap}.nav strong{font-size:16px}.tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.tab{padding:11px 8px;font-size:13px}.answers{grid-template-columns:1fr 1fr}.answer{font-size:21px;padding:14px 8px}.question{font-size:25px}.runner{height:210px}.mazegrid{gap:6px}.mazegrid button{font-size:22px}}
-</style></head>
+
+:root {
+  --wine: #501b2a;
+  --wine2: #702b3d;
+  --gold: #c7a66a;
+  --cream: #f4eedf;
+  --paper: #fffaf0;
+  --ink: #292326;
+  --muted: #766b68;
+  --green: #476b59;
+  --red: #9a3f43;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: 'Cairo', sans-serif;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  border: 0;
+}
+
+.hero {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 75% 20%, #7b3947 0, transparent 30%),
+    linear-gradient(135deg, #24151c, #501b2a 65%, #2b171e);
+  color: var(--cream);
+  padding: 26px 7vw 60px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero:after {
+  content: 'وَ';
+  position: absolute;
+  left: 4%;
+  bottom: -140px;
+  font: 700 420px 'Amiri';
+  color: #ffffff0b;
+  pointer-events: none;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.logo { font-weight: 900; letter-spacing: .5px; }
+
+.logo small {
+  display: block;
+  color: #d9c69f;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.pill {
+  border: 1px solid #c7a66a88;
+  border-radius: 30px;
+  padding: 8px 15px;
+  color: #e8d8b7;
+  font-size: 12px;
+}
+
+.hero-content {
+  max-width: 750px;
+  margin: 110px auto 0;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.eyebrow {
+  color: #d4b779;
+  letter-spacing: 2px;
+  font-size: 13px;
+}
+
+.hero h1 {
+  font: 700 clamp(44px, 8vw, 82px)/1.2 'Amiri';
+  margin: 12px 0;
+}
+
+.hero p {
+  color: #e6dccc;
+  font-size: 16px;
+  line-height: 2;
+  max-width: 580px;
+  margin: 0 auto 30px;
+}
+
+.primary {
+  background: var(--gold);
+  color: #2c1a1e;
+  padding: 14px 30px;
+  border-radius: 8px;
+  font-weight: 900;
+  box-shadow: 0 8px 25px #0003;
+}
+
+.secondary {
+  background: transparent;
+  color: var(--cream);
+  border: 1px solid #c7a66a88;
+  padding: 13px 24px;
+  border-radius: 8px;
+  margin-right: 8px;
+}
+
+.ornament {
+  margin: 35px auto 0;
+  color: #c7a66a;
+  font: 30px 'Amiri';
+}
+
+.app {
+  display: none;
+  max-width: 1100px;
+  margin: auto;
+  padding: 26px 18px 60px;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.nav strong {
+  color: var(--wine);
+  font-size: 20px;
+}
+
+.nav button {
+  background: #e7dcc7;
+  color: var(--wine);
+  padding: 9px 14px;
+  border-radius: 7px;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+
+.tab {
+  padding: 10px 16px;
+  background: #e7dcc7;
+  color: var(--wine);
+  border-radius: 7px;
+  font-weight: 700;
+}
+
+.tab.active {
+  background: var(--wine);
+  color: var(--cream);
+}
+
+.panel {
+  background: var(--paper);
+  border: 1px solid #e3d6bf;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 10px 30px #3a20200b;
+}
+
+.panel h2 {
+  font: 700 32px 'Amiri';
+  color: var(--wine);
+  margin: 0 0 8px;
+}
+
+.muted { color: var(--muted); line-height: 1.9; }
+
+.rulegrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 13px;
+  margin-top: 18px;
+}
+
+.rule {
+  background: #f5efdf;
+  border: 1px solid #e7dac1;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.rule h3 { color: var(--wine); margin: 0 0 8px; }
+
+.example {
+  font: 700 24px 'Amiri';
+  color: var(--green);
+  margin-top: 8px;
+}
+
+.gamehead {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.score {
+  background: #f0e5d0;
+  color: var(--wine);
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-weight: 800;
+}
+
+.question {
+  font: 700 30px 'Amiri';
+  text-align: center;
+  margin: 26px 0 8px;
+}
+
+.hint { text-align: center; color: var(--muted); }
+
+.answers {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 12px;
+  margin: 24px 0;
+}
+
+.answer {
+  background: #f1e8d8;
+  border: 1px solid #e0d1b5;
+  padding: 16px;
+  border-radius: 10px;
+  font: 700 25px 'Amiri';
+  color: var(--wine);
+}
+
+.answer:hover { background: #e9d8b9; }
+.answer:disabled { cursor: default; opacity: .8; }
+
+.feedback {
+  text-align: center;
+  min-height: 35px;
+  font-weight: 800;
+  line-height: 1.8;
+}
+
+.next {
+  display: block;
+  margin: 15px auto 0;
+  background: var(--wine);
+  color: white;
+  padding: 12px 25px;
+  border-radius: 8px;
+}
+
+.hidden { display: none !important; }
+
+.runner {
+  height: 260px;
+  border-radius: 14px;
+  background: linear-gradient(#eadfc9, #d8c4a1);
+  position: relative;
+  overflow: hidden;
+  margin: 18px 0;
+  border: 1px solid #d1bd98;
+}
+
+.track {
+  position: absolute;
+  bottom: 28px;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: #9b835e;
+}
+
+.runnerchar {
+  position: absolute;
+  bottom: 35px;
+  left: 12%;
+  font-size: 45px;
+  transition: .2s;
+}
+
+.obstacle {
+  position: absolute;
+  bottom: 35px;
+  right: 15%;
+  font: 700 32px 'Amiri';
+  color: var(--wine);
+  background: #fff8e9;
+  padding: 7px 15px;
+  border-radius: 9px;
+}
+
+.mazegrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  max-width: 430px;
+  margin: 20px auto;
+}
+
+.mazegrid button {
+  aspect-ratio: 1;
+  background: #eadfc9;
+  border: 1px solid #d4c19e;
+  border-radius: 9px;
+  color: var(--wine);
+  font-size: 27px;
+}
+
+.mazegrid button.opened {
+  background: #dce8dc;
+  color: var(--green);
+}
+
+.footer {
+  text-align: center;
+  color: #8a7d70;
+  font-size: 12px;
+  margin: 30px 0;
+}
+
+.progress {
+  height: 7px;
+  background: #e7dcc7;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 12px 0;
+}
+
+.progress span {
+  display: block;
+  height: 100%;
+  background: var(--gold);
+  width: 0;
+  transition: .3s;
+}
+
+@media(max-width:700px) {
+  .hero-content { margin-top: 72px; }
+  .hero { padding: 22px 18px 42px; min-height: 100svh; }
+  .top { align-items: flex-start; }
+  .logo { font-size: 17px; }
+  .pill { font-size: 10px; padding: 7px 10px; }
+  .hero h1 { font-size: clamp(48px, 13vw, 72px); }
+  .hero p { font-size: 14px; }
+  .primary, .secondary {
+    width: 100%;
+    margin: 6px 0;
+    padding: 14px 16px;
+  }
+  .app { padding: 16px 12px 40px; }
+  .panel { padding: 16px; }
+  .nav { align-items: flex-start; flex-wrap: wrap; }
+  .nav strong { font-size: 16px; }
+  .tabs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; }
+  .tab { padding: 11px 8px; font-size: 13px; }
+  .answers { grid-template-columns: 1fr 1fr; }
+  .answer { font-size: 21px; padding: 14px 8px; }
+  .question { font-size: 25px; }
+  .runner { height: 210px; }
+  .mazegrid { gap: 6px; }
+  .mazegrid button { font-size: 22px; }
+}
+</style>
+</head>
+
 <body>
-<section class="hero" id="home"><div class="top"><div class="logo">فَاصِل ونَواصِل <small>منصّة تفاعلية للغة العربية</small></div><div class="pill">منصّة لغوية تفاعلية</div></div><div class="hero-content"><div class="eyebrow">مغامرة في الكفاية الإملائية</div><h1>فَاصِل<br>ونَواصِل</h1><p>بين الفصل والوصل تبدأ الحكاية. تعلّم القواعد، اختبر دقّتك، واجمع النقاط في مغامرة تفاعلية باللغة العربية.</p><button class="primary" onclick="startApp()">ابدأ الرحلة ←</button><button class="secondary" onclick="startApp('learn')">تعرّف إلى القواعد</button><div class="ornament">✦　❖　✦</div></div></section>
-<main class="app" id="app"><div class="nav"><strong>فَاصِل ونَواصِل | مغامرتك اللغوية</strong><button onclick="goHome()">العودة للرئيسية</button></div><div class="tabs"><button class="tab active" data-tab="learn" onclick="showTab('learn')">دليل القواعد</button><button class="tab" data-tab="challenge" onclick="showTab('challenge')">اختبر معرفتك</button><button class="tab" data-tab="runner" onclick="showTab('runner')">تحدّي الكلمات</button><button class="tab" data-tab="maze" onclick="showTab('maze')">متاهة الحروف</button></div>
-<section id="learn" class="panel"><h2>متى نصل؟ ومتى نفصل؟</h2><p class="muted">الأصل أن كل كلمة يصح الابتداء بها والوقف عليها تُكتب منفصلة، أمّا ما لا يصح الابتداء به والوقف عليه فيُوصل، وتوجد مواضع محددة للوصول في الرسم الإملائي.</p><div class="rulegrid"><article class="rule"><h3>١. الكلمات التي لا تستقل</h3><p>ما لا يصح الابتداء به أو الوقف عليه يُوصل بما بعده أو قبله بحسب القاعدة.</p><div class="example">لِـ + بيتنا = لبيتنا</div></article><article class="rule"><h3>٢. الكلمات المركّبة</h3><p>إذا رُكّب لفظان وصارا يُستعملان كالكلمة الواحدة، فقد يُوصلان.</p><div class="example">بعل + بك = بعلبك</div></article><article class="rule"><h3>٣. وصل «لا»</h3><p>تُوصل في مواضع مثل «أن لا» و«كي لا» و«إن لا» وفق الاستعمال الوارد في الدرس.</p><div class="example">ألا – لكيلا – لئلا</div></article><article class="rule"><h3>٤. وصل «مَن» بحروف الجر</h3><p>إذا اتصلت «مَن» بحروف الجر «مِن» أو «عن» أو «في» ونحوها، تُكتب متصلة.</p><div class="example">مِمَّن – عمَّن – فيمن</div></article><article class="rule"><h3>٥. وصل «ما»</h3><p>تُوصل «ما» في مواضع متعددة، ومنها بعض الحروف والظروف والألفاظ.</p><div class="example">إنما – أينما – كلما</div></article><article class="rule"><h3>٦. مواضع الفصل</h3><p>تُفصل الكلمات المستقلة، وتُفصل «مئة» عن العدد قبلها.</p><div class="example">ثلاث مئة – خمس مئة</div></article></div><p class="muted" style="margin-top:18px">تنبيه: «ما» الاستفهامية قد تُحذف ألفها بعد حروف الجر، مثل: بِمَ؟ وعلامَ؟ أمّا «ما» الموصولة فتبقى ألفها، مثل: عمّا رأيت.</p><button class="next" onclick="showTab('challenge')">انتقل إلى الاختبار</button></section>
-<section id="challenge" class="panel hidden"><div class="gamehead"><div><h2>اختبر معرفتك</h2><div class="muted">اختر الرسم الإملائي الصحيح.</div></div><div class="score">النقاط: <span id="score">٠</span></div></div><div class="progress"><span id="progress"></span></div><div class="question" id="qtext"></div><div class="hint" id="qhint">اختر الإجابة الصحيحة من الخيارات.</div><div class="answers" id="answers"></div><div class="feedback" id="feedback"></div><button class="next hidden" id="nextq" onclick="nextQuestion()">السؤال التالي</button></section>
-<section id="runner" class="panel hidden"><h2>تحدّي الكلمات</h2><p class="muted">تجاوز العقبة باختيار الكلمة المكتوبة كتابة صحيحة. كل إجابة صحيحة تمنحك نقطة!</p><div class="gamehead"><span class="score">النقاط: <span id="rscore">٠</span></span><span class="score">الجولة: <span id="rround">١</span></span></div><div class="runner"><div class="track"></div><div class="runnerchar">🏃🏻</div><div class="obstacle" id="robstacle">؟</div></div><div class="question" id="rquestion">أيّهما صحيح؟</div><div class="answers" id="ranswers"></div><div class="feedback" id="rfeedback"></div><button class="next hidden" id="rnext" onclick="runnerNext()">تابع الركض</button></section>
-<section id="maze" class="panel hidden"><h2>متاهة الحروف</h2><p class="muted">أمامك ثلاثة أبواب. أجب عن السؤال لتفتح باب الخروج.</p><div class="question" id="mquestion">كيف تُكتب «من + من»؟</div><div class="mazegrid" id="mazegrid"><button onclick="mazeAnswer(0)">١</button><button onclick="mazeAnswer(1)">٢</button><button onclick="mazeAnswer(2)">٣</button></div><div class="feedback" id="mfeedback"></div><button class="next hidden" id="mnext" onclick="mazeNext()">إلى السؤال التالي</button></section>
-<div class="footer">فَاصِل ونَواصِل — تعلّم، جرّب، واكتب بثقة ✦</div></main>
+
+<section class="hero" id="home">
+  <div class="top">
+    <div class="logo">
+      فَاصِل ونَواصِل
+      <small>منصّة تفاعلية للغة العربية</small>
+    </div>
+    <div class="pill">منصّة لغوية تفاعلية</div>
+  </div>
+
+  <div class="hero-content">
+    <div class="eyebrow">مغامرة في الكفاية الإملائية</div>
+    <h1>فَاصِل<br>ونَواصِل</h1>
+    <p>
+      بين الفصل والوصل تبدأ الحكاية.
+      تعلّم القواعد، اختبر دقّتك، واجمع النقاط
+      في مغامرة تفاعلية باللغة العربية.
+    </p>
+    <button class="primary" onclick="startApp()">ابدأ الرحلة ←</button>
+    <button class="secondary" onclick="startApp('learn')">تعرّف إلى القواعد</button>
+    <div class="ornament">✦　❖　✦</div>
+  </div>
+</section>
+
+<main class="app" id="app">
+  <div class="nav">
+    <strong>فَاصِل ونَواصِل | مغامرتك اللغوية</strong>
+    <button onclick="goHome()">العودة للرئيسية</button>
+  </div>
+
+  <div class="tabs">
+    <button class="tab active" data-tab="learn" onclick="showTab('learn')">دليل القواعد</button>
+    <button class="tab" data-tab="challenge" onclick="showTab('challenge')">اختبر معرفتك</button>
+    <button class="tab" data-tab="runner" onclick="showTab('runner')">تحدّي الكلمات</button>
+    <button class="tab" data-tab="maze" onclick="showTab('maze')">متاهة الحروف</button>
+  </div>
+
+  <section id="learn" class="panel">
+    <h2>متى نصل؟ ومتى نفصل؟</h2>
+    <p class="muted">
+      الأصل أن كل كلمة يصح الابتداء بها والوقف عليها تُكتب منفصلة،
+      أمّا ما لا يصح الابتداء به والوقف عليه فيُوصل،
+      وتوجد مواضع محددة للوصول في الرسم الإملائي.
+    </p>
+
+    <div class="rulegrid">
+      <article class="rule">
+        <h3>١. الكلمات التي لا تستقل</h3>
+        <p>ما لا يصح الابتداء به أو الوقف عليه يُوصل بما بعده أو قبله بحسب القاعدة.</p>
+        <div class="example">لِـ + بيتنا = لبيتنا</div>
+      </article>
+
+      <article class="rule">
+        <h3>٢. الكلمات المركّبة</h3>
+        <p>إذا رُكّب لفظان وصارا يُستعملان كالكلمة الواحدة، فقد يُوصلان.</p>
+        <div class="example">بعل + بك = بعلبك</div>
+      </article>
+
+      <article class="rule">
+        <h3>٣. وصل «لا»</h3>
+        <p>تُوصل في مواضع مثل «أن لا» و«كي لا» و«إن لا» وفق الاستعمال الوارد في الدرس.</p>
+        <div class="example">ألا – لكيلا – لئلا</div>
+      </article>
+
+      <article class="rule">
+        <h3>٤. وصل «مَن» بحروف الجر</h3>
+        <p>إذا اتصلت «مَن» بحروف الجر «مِن» أو «عن» أو «في» ونحوها، تُكتب متصلة.</p>
+        <div class="example">مِمَّن – عمَّن – فيمن</div>
+      </article>
+
+      <article class="rule">
+        <h3>٥. وصل «ما»</h3>
+        <p>تُوصل «ما» في مواضع متعددة، ومنها بعض الحروف والظروف والألفاظ.</p>
+        <div class="example">إنما – أينما – كلما</div>
+      </article>
+
+      <article class="rule">
+        <h3>٦. مواضع الفصل</h3>
+        <p>تُفصل الكلمات المستقلة، وتُفصل «مئة» عن العدد قبلها.</p>
+        <div class="example">ثلاث مئة – خمس مئة</div>
+      </article>
+    </div>
+
+    <p class="muted" style="margin-top:18px">
+      تنبيه: «ما» الاستفهامية قد تُحذف ألفها بعد حروف الجر،
+      مثل: بِمَ؟ وعلامَ؟ أمّا «ما» الموصولة فتبقى ألفها،
+      مثل: عمّا رأيت.
+    </p>
+    <button class="next" onclick="showTab('challenge')">انتقل إلى الاختبار</button>
+  </section>
+
+  <section id="challenge" class="panel hidden">
+    <div class="gamehead">
+      <div>
+        <h2>اختبر معرفتك</h2>
+        <div class="muted">اختر الرسم الإملائي الصحيح.</div>
+      </div>
+      <div class="score">النقاط: <span id="score">٠</span></div>
+    </div>
+
+    <div class="progress"><span id="progress"></span></div>
+    <div class="question" id="qtext"></div>
+    <div class="hint" id="qhint">اختر الإجابة الصحيحة من الخيارات.</div>
+    <div class="answers" id="answers"></div>
+    <div class="feedback" id="feedback"></div>
+    <button class="next hidden" id="nextq" onclick="nextQuestion()">السؤال التالي</button>
+  </section>
+
+  <section id="runner" class="panel hidden">
+    <h2>تحدّي الكلمات</h2>
+    <p class="muted">تجاوز العقبة باختيار الكلمة المكتوبة كتابة صحيحة. كل إجابة صحيحة تمنحك نقطة!</p>
+
+    <div class="gamehead">
+      <span class="score">النقاط: <span id="rscore">٠</span></span>
+      <span class="score">الجولة: <span id="rround">١</span></span>
+    </div>
+
+    <div class="runner">
+      <div class="track"></div>
+      <div class="runnerchar">🏃🏻</div>
+      <div class="obstacle" id="robstacle">؟</div>
+    </div>
+
+    <div class="question" id="rquestion">أيّهما صحيح؟</div>
+    <div class="answers" id="ranswers"></div>
+    <div class="feedback" id="rfeedback"></div>
+    <button class="next hidden" id="rnext" onclick="runnerNext()">تابع الركض</button>
+  </section>
+
+  <section id="maze" class="panel hidden">
+    <h2>متاهة الحروف</h2>
+    <p class="muted">أمامك ثلاثة أبواب. أجب عن السؤال لتفتح باب الخروج.</p>
+    <div class="question" id="mquestion">كيف تُكتب «من + من»؟</div>
+    <div class="mazegrid" id="mazegrid">
+      <button onclick="mazeAnswer(0)">١</button>
+      <button onclick="mazeAnswer(1)">٢</button>
+      <button onclick="mazeAnswer(2)">٣</button>
+    </div>
+    <div class="feedback" id="mfeedback"></div>
+    <button class="next hidden" id="mnext" onclick="mazeNext()">إلى السؤال التالي</button>
+  </section>
+
+  <div class="footer">فَاصِل ونَواصِل — تعلّم، جرّب، واكتب بثقة ✦</div>
+</main>
+
 <script>
-const questions=[
-{q:'اختر الكتابة الصحيحة:',opts:['لبيتنا','لِ بيتنا'],a:0,why:'تُوصل لام الجر بالكلمة بعدها.'},
-{q:'أيّهما صحيح؟',opts:['ألا تخافوا','أن لا تخافوا'],a:0,why:'تُوصل «أن» بـ«لا» في هذا الموضع.'},
-{q:'اختر الرسم الصحيح:',opts:['ممن أخذت العلم؟','من من أخذت العلم؟'],a:0,why:'تُوصل «مَن» بحرف الجر «مِن».'},
-{q:'كيف نكتب «ثلاث + مئة»؟',opts:['ثلاثمئة','ثلاث مئة'],a:1,why:'تُفصل كلمة «مئة» عن العدد.'},
-{q:'اختر الكتابة الصحيحة:',opts:['أين ما تذهب','أينما تذهب'],a:1,why:'تُوصل «ما» بأسماء الشرط والظروف في مواضعها.'},
-{q:'أيّهما صحيح؟',opts:['عمّن تتحدث؟','عن من تتحدث؟'],a:0,why:'تُوصل «مَن» بـ«عن»، وتحذف نون «عن» وتدغم.'},
-{q:'اختر الرسم الصحيح:',opts:['عجبت مما رأيت','عجبت ممّا رأيت'],a:1,why:'«ما» الموصولة تبقى ألفها بعد حرف الجر، وتكتب متصلة.'},
-{q:'أيّهما صحيح؟',opts:['لكيلا تتأخر','لكي لا تتأخر'],a:0,why:'تُوصل «كي» بـ«لا» في هذا الموضع.'}
-];let qi=0,score=0,answered=false;
-function ar(n){return String(n).replace(/[0-9]/g,d=>'٠١٢٣٤٥٦٧٨٩'[d])}
-function startApp(tab='learn'){document.getElementById('home').style.display='none';document.getElementById('app').style.display='block';showTab(tab);if(tab==='challenge')renderQ()}
-function goHome(){document.getElementById('home').style.display='block';document.getElementById('app').style.display='none'}
-function showTab(id){document.querySelectorAll('.app>section').forEach(s=>s.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.tab===id));if(id==='challenge'&&!document.getElementById('qtext').textContent)renderQ();if(id==='runner'&&!document.getElementById('rquestion').dataset.ready)initRunner();if(id==='maze'&&!document.getElementById('mquestion').dataset.ready)initMaze()}
-function renderQ(){let q=questions[qi];answered=false;document.getElementById('qtext').textContent=q.q;document.getElementById('qhint').textContent='السؤال '+ar(qi+1)+' من '+ar(questions.length);document.getElementById('answers').innerHTML='';q.opts.forEach((o,i)=>{let b=document.createElement('button');b.className='answer';b.textContent=o;b.onclick=()=>answerQ(i);document.getElementById('answers').appendChild(b)});document.getElementById('feedback').textContent='';document.getElementById('nextq').classList.add('hidden');document.getElementById('progress').style.width=(qi/questions.length*100)+'%';document.getElementById('score').textContent=ar(score)}
-function answerQ(i){if(answered)return;answered=true;let q=questions[qi],ok=i===q.a;if(ok)score++;document.getElementById('feedback').textContent=(ok?'أحسنت! إجابة صحيحة. ':'ليست هذه الإجابة الصحيحة. ')+q.why;document.getElementById('feedback').style.color=ok?'#476b59':'#9a3f43';document.querySelectorAll('#answers button').forEach((b,j)=>{b.disabled=true;if(j===q.a)b.style.border='2px solid #476b59'});document.getElementById('score').textContent=ar(score);document.getElementById('nextq').classList.remove('hidden');document.getElementById('nextq').textContent=qi===questions.length-1?'عرض النتيجة':'السؤال التالي'}
-function nextQuestion(){if(qi<questions.length-1){qi++;renderQ()}else{document.getElementById('qtext').textContent='أكملت التحدّي! نتيجتك: '+ar(score)+' من '+ar(questions.length);document.getElementById('answers').innerHTML='';document.getElementById('feedback').textContent=score>=6?'ممتاز! أصبحت قريباً من لقب حارس الكتابة.':'بداية جيدة! راجع دليل القواعد وحاول مجدداً.';document.getElementById('nextq').textContent='إعادة التحدّي';document.getElementById('nextq').onclick=()=>{qi=0;score=0;document.getElementById('nextq').onclick=nextQuestion;renderQ()}}}
-let ri=0,rs=0;const runQs=[{q:'اختر الصحيح:',o:['أينما','أين ما'],a:0},{q:'اختر الصحيح:',o:['خمس مئة','خمسمئة'],a:0},{q:'اختر الصحيح:',o:['عمّن','عن من'],a:0},{q:'اختر الصحيح:',o:['لكيلا','لكي لا'],a:0},{q:'اختر الصحيح:',o:['فيمن','في من'],a:0}];function initRunner(){document.getElementById('rquestion').dataset.ready='1';renderRunner()}
-function renderRunner(){let q=runQs[ri%runQs.length];document.getElementById('rquestion').textContent=q.q;document.getElementById('robstacle').textContent='✦';document.getElementById('rround').textContent=ar(ri+1);document.getElementById('rscore').textContent=ar(rs);document.getElementById('rfeedback').textContent='';document.getElementById('rnext').classList.add('hidden');let box=document.getElementById('ranswers');box.innerHTML='';q.o.forEach((o,i)=>{let b=document.createElement('button');b.className='answer';b.textContent=o;b.onclick=()=>{box.querySelectorAll('button').forEach(x=>x.disabled=true);if(i===q.a){rs++;document.getElementById('rfeedback').textContent='تجاوزت العقبة! +١ نقطة';document.getElementById('rfeedback').style.color='#476b59'}else{document.getElementById('rfeedback').textContent='اصطدمت بالعقبة! راجع القاعدة وحاول مجدداً.';document.getElementById('rfeedback').style.color='#9a3f43'}document.getElementById('rscore').textContent=ar(rs);document.getElementById('rnext').classList.remove('hidden')};box.appendChild(b)})}function runnerNext(){ri++;renderRunner()}
-let mi=0;const mazeQs=[{q:'كيف تُكتب «من + من»؟',o:['من من','ممن','منمَن'],a:1},{q:'كيف تُكتب «عن + من»؟',o:['عنمن','عمّن','عن من'],a:1},{q:'اختر الكتابة الصحيحة:',o:['ثلاثمئة','ثلاث مئة','ثلاث-مئة'],a:1},{q:'اختر الكتابة الصحيحة:',o:['إنما','إن ما','إن-ما'],a:0}];function initMaze(){document.getElementById('mquestion').dataset.ready='1';renderMaze()}function renderMaze(){let q=mazeQs[mi%mazeQs.length];document.getElementById('mquestion').textContent=q.q;document.getElementById('mfeedback').textContent='';document.getElementById('mnext').classList.add('hidden');let g=document.getElementById('mazegrid');g.innerHTML='';q.o.forEach((o,i)=>{let b=document.createElement('button');b.textContent=o;b.style.fontSize='20px';b.onclick=()=>{g.querySelectorAll('button').forEach(x=>x.disabled=true);if(i===q.a){b.classList.add('opened');b.textContent='✓';document.getElementById('mfeedback').textContent='الباب فُتح! إجابة صحيحة.';document.getElementById('mfeedback').style.color='#476b59'}else{document.getElementById('mfeedback').textContent='هذا الباب مغلق. جرّب في السؤال التالي.';document.getElementById('mfeedback').style.color='#9a3f43'}document.getElementById('mnext').classList.remove('hidden')};g.appendChild(b)})}function mazeNext(){mi++;renderMaze()}
-</script></body></html>
+const questions = [
+  {q:'اختر الكتابة الصحيحة:',opts:['لبيتنا','لِ بيتنا'],a:0,why:'تُوصل لام الجر بالكلمة بعدها.'},
+  {q:'أيّهما صحيح؟',opts:['ألا تخافوا','أن لا تخافوا'],a:0,why:'تُوصل «أن» بـ«لا» في هذا الموضع.'},
+  {q:'اختر الرسم الصحيح:',opts:['ممن أخذت العلم؟','من من أخذت العلم؟'],a:0,why:'تُوصل «مَن» بحرف الجر «مِن».'},
+  {q:'كيف نكتب «ثلاث + مئة»؟',opts:['ثلاثمئة','ثلاث مئة'],a:1,why:'تُفصل كلمة «مئة» عن العدد.'},
+  {q:'اختر الكتابة الصحيحة:',opts:['أين ما تذهب','أينما تذهب'],a:1,why:'تُوصل «ما» بأسماء الشرط والظروف في مواضعها.'},
+  {q:'أيّهما صحيح؟',opts:['عمّن تتحدث؟','عن من تتحدث؟'],a:0,why:'تُوصل «مَن» بـ«عن» في هذا الموضع.'},
+  {q:'اختر الرسم الصحيح:',opts:['عجبت مما رأيت','عجبت ممّا رأيت'],a:1,why:'«ما» الموصولة تكتب متصلة بعد حرف الجر.'},
+  {q:'أيّهما صحيح؟',opts:['لكيلا تتأخر','لكي لا تتأخر'],a:0,why:'تُوصل «كي» بـ«لا» في هذا الموضع.'}
+];
+
+let qi = 0;
+let score = 0;
+let answered = false;
+
+function ar(n) {
+  return String(n).replace(/[0-9]/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
+}
+
+function startApp(tab = 'learn') {
+  document.getElementById('home').style.display = 'none';
+  document.getElementById('app').style.display = 'block';
+  showTab(tab);
+  if (tab === 'challenge') renderQ();
+}
+
+function goHome() {
+  document.getElementById('home').style.display = 'block';
+  document.getElementById('app').style.display = 'none';
+}
+
+function showTab(id) {
+  document.querySelectorAll('.app>section').forEach(s => s.classList.add('hidden'));
+  document.getElementById(id).classList.remove('hidden');
+
+  document.querySelectorAll('.tab').forEach(b => {
+    b.classList.toggle('active', b.dataset.tab === id);
+  });
+
+  if (id === 'challenge' && !document.getElementById('qtext').textContent) renderQ();
+  if (id === 'runner' && !document.getElementById('rquestion').dataset.ready) initRunner();
+  if (id === 'maze' && !document.getElementById('mquestion').dataset.ready) initMaze();
+}
+
+function renderQ() {
+  const q = questions[qi];
+  answered = false;
+
+  document.getElementById('qtext').textContent = q.q;
+  document.getElementById('qhint').textContent =
+    'السؤال ' + ar(qi + 1) + ' من ' + ar(questions.length);
+
+  const box = document.getElementById('answers');
+  box.innerHTML = '';
+
+  q.opts.forEach((o, i) => {
+    const b = document.createElement('button');
+    b.className = 'answer';
+    b.textContent = o;
+    b.onclick = () => answerQ(i);
+    box.appendChild(b);
+  });
+
+  document.getElementById('feedback').textContent = '';
+  document.getElementById('nextq').classList.add('hidden');
+  document.getElementById('progress').style.width =
+    (qi / questions.length * 100) + '%';
+  document.getElementById('score').textContent = ar(score);
+}
+
+function answerQ(i) {
+  if (answered) return;
+  answered = true;
+
+  const q = questions[qi];
+  const ok = i === q.a;
+  if (ok) score++;
+
+  const feedback = document.getElementById('feedback');
+  feedback.textContent =
+    (ok ? 'أحسنت! إجابة صحيحة. ' : 'ليست هذه الإجابة الصحيحة. ') + q.why;
+  feedback.style.color = ok ? '#476b59' : '#9a3f43';
+
+  document.querySelectorAll('#answers button').forEach((b, j) => {
+    b.disabled = true;
+    if (j === q.a) b.style.border = '2px solid #476b59';
+  });
+
+  document.getElementById('score').textContent = ar(score);
+  document.getElementById('nextq').classList.remove('hidden');
+  document.getElementById('nextq').textContent =
+    qi === questions.length - 1 ? 'عرض النتيجة' : 'السؤال التالي';
+}
+
+function nextQuestion() {
+  if (qi < questions.length - 1) {
+    qi++;
+    renderQ();
+  } else {
+    document.getElementById('qtext').textContent =
+      'أكملت التحدّي! نتيجتك: ' + ar(score) + ' من ' + ar(questions.length);
+    document.getElementById('answers').innerHTML = '';
+    document.getElementById('feedback').textContent =
+      score >= 6
+        ? 'ممتاز! أصبحت قريباً من لقب حارس الكتابة.'
+        : 'بداية جيدة! راجع دليل القواعد وحاول مجدداً.';
+
+    const btn = document.getElementById('nextq');
+    btn.textContent = 'إعادة التحدّي';
+    btn.onclick = () => {
+      qi = 0;
+      score = 0;
+      btn.onclick = nextQuestion;
+      renderQ();
+    };
+  }
+}
+
+let ri = 0;
+let rs = 0;
+
+const runQs = [
+  {q:'اختر الصحيح:',o:['أينما','أين ما'],a:0},
+  {q:'اختر الصحيح:',o:['خمس مئة','خمسمئة'],a:0},
+  {q:'اختر الصحيح:',o:['عمّن','عن من'],a:0},
+  {q:'اختر الصحيح:',o:['لكيلا','لكي لا'],a:0},
+  {q:'اختر الصحيح:',o:['فيمن','في من'],a:0}
+];
+
+function initRunner() {
+  document.getElementById('rquestion').dataset.ready = '1';
+  renderRunner();
+}
+
+function renderRunner() {
+  const q = runQs[ri % runQs.length];
+
+  document.getElementById('rquestion').textContent = q.q;
+  document.getElementById('robstacle').textContent = '✦';
+  document.getElementById('rround').textContent = ar(ri + 1);
+  document.getElementById('rscore').textContent = ar(rs);
+  document.getElementById('rfeedback').textContent = '';
+  document.getElementById('rnext').classList.add('hidden');
+
+  const box = document.getElementById('ranswers');
+  box.innerHTML = '';
+
+  q.o.forEach((o, i) => {
+    const b = document.createElement('button');
+    b.className = 'answer';
+    b.textContent = o;
+
+    b.onclick = () => {
+      box.querySelectorAll('button').forEach(x => x.disabled = true);
+
+      if (i === q.a) {
+        rs++;
+        document.getElementById('rfeedback').textContent = 'تجاوزت العقبة! +١ نقطة';
+        document.getElementById('rfeedback').style.color = '#476b59';
+      } else {
+        document.getElementById('rfeedback').textContent =
+          'اصطدمت بالعقبة! راجع القاعدة وحاول مجدداً.';
+        document.getElementById('rfeedback').style.color = '#9a3f43';
+      }
+
+      document.getElementById('rscore').textContent = ar(rs);
+      document.getElementById('rnext').classList.remove('hidden');
+    };
+
+    box.appendChild(b);
+  });
+}
+
+function runnerNext() {
+  ri++;
+  renderRunner();
+}
+
+let mi = 0;
+
+const mazeQs = [
+  {q:'كيف تُكتب «من + من»؟',o:['من من','ممن','منمَن'],a:1},
+  {q:'كيف تُكتب «عن + من»؟',o:['عنمن','عمّن','عن من'],a:1},
+  {q:'اختر الكتابة الصحيحة:',o:['ثلاثمئة','ثلاث مئة','ثلاث-مئة'],a:1},
+  {q:'اختر الكتابة الصحيحة:',o:['إنما','إن ما','إن-ما'],a:0}
+];
+
+function initMaze() {
+  document.getElementById('mquestion').dataset.ready = '1';
+  renderMaze();
+}
+
+function renderMaze() {
+  const q = mazeQs[mi % mazeQs.length];
+
+  document.getElementById('mquestion').textContent = q.q;
+  document.getElementById('mfeedback').textContent = '';
+  document.getElementById('mnext').classList.add('hidden');
+
+  const grid = document.getElementById('mazegrid');
+  grid.innerHTML = '';
+
+  q.o.forEach((o, i) => {
+    const b = document.createElement('button');
+    b.textContent = o;
+    b.style.fontSize = '20px';
+
+    b.onclick = () => {
+      grid.querySelectorAll('button').forEach(x => x.disabled = true);
+
+      if (i === q.a) {
+        b.classList.add('opened');
+        b.textContent = '✓';
+        document.getElementById('mfeedback').textContent =
+          'الباب فُتح! إجابة صحيحة.';
+        document.getElementById('mfeedback').style.color = '#476b59';
+      } else {
+        document.getElementById('mfeedback').textContent =
+          'هذا الباب مغلق. جرّب في السؤال التالي.';
+        document.getElementById('mfeedback').style.color = '#9a3f43';
+      }
+
+      document.getElementById('mnext').classList.remove('hidden');
+    };
+
+    grid.appendChild(b);
+  });
+}
+
+function mazeNext() {
+  mi++;
+  renderMaze();
+}
+</script>
+
+</body>
+</html>
